@@ -1,0 +1,115 @@
+<?php
+include_once('./_common.php');
+
+define('_INDEX_', true);
+if (!defined('_GNUBOARD_')) exit; // 개별 페이지 접근 불가
+
+if(defined('G5_THEME_PATH')) {
+    require_once(G5_THEME_PATH.'/index.php');
+    return;
+}
+
+if (G5_IS_MOBILE) {
+    include_once(G5_MOBILE_PATH.'/index.php');
+    return;
+}
+
+// include_once(G5_PATH.'/head.php');
+?>
+
+<div class="wrap sub0202-1" id="sub02">
+    <?php include_once(G5_PATH.'/head.php'); ?>
+    <div class="top">
+        <div class="title">
+            <h3>PRODUCT</h3>
+            <h1>제품소개</h1>
+        </div>
+        <div class="menu">
+            <div class="t_nav">
+                <a href="sub0201.php">시트방수재</a>
+                <div>│</div>
+                <a class="slct" href="sub0202.php">도막방수재</a>
+                <div>│</div>
+                <a href="sub0203.php">부자재</a>
+                <div>│</div>
+                <a href="sub0204.php">기타</a>
+            </div>
+        </div>
+    </div>
+    <div class="section1">
+        <img src="images/PERMAGREEN.png">
+        <div class="txt">
+            <h1>PERMA SEAL GREEN (방수·방근 보강용)</h1>
+            <div class="content1">
+                <h3>개요</h3>
+                <p>방근 기능이 첨가된 일액형 Gel 형상의 보강용 씰<br><br>
+                    상온 경화형으로 건조 및 경화속도가 빠르고, 접착력이 뛰어남<br><br>
+                    포장 : 20kg Pail
+                </p>
+            </div>
+            <div class="content2">
+                <div class="left">
+                    <h3>특성</h3>
+                    <p>속건성 아스팔트 컴파운드를 주원료로 콘크리트, 석재, 목재 및 금속표면에 강력한 접착력을 나타내는 방수·방근용 도막 방수재<br><br>
+                        합성고무의 우수한 탄력성과 신축성은 구조물의 미세한 균열에 대응하여 방수층 및 구조물의 파손 방지<br><br>
+                        Gel 타입으로 건축 및 토목 구조물의 돌출부, 구멍, 균열 보수용으로 사용 가능
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="section2">
+        <h3>품질성능기준</h3>
+        <table class="table">
+            <thead height="63px">
+                <tr>
+                    <th width="163px">구분</th>
+                    <th width="348px">시험항목</th>
+                    <th width="118px">단위</th>
+                    <th width="600px">품질기준</th>
+                    <th width="168px">비고</th>
+                </tr>
+            </thead>
+            <tbody height="600px">
+                <tr>
+                    <td rowspan="6" style="border-left: none;">PERMASEAL<br>Green<br>방수·방근<br>도막재</td>
+                    <td>고형분</td>
+                    <td>%</td>
+                    <td>80 이상</td>
+                    <td style="border-right: none;">KS M 3705</td>
+                </tr>
+                <tr>
+                    <td>회분</td>
+                    <td>%</td>
+                    <td>30 이하</td>
+                    <td style="border-right: none;">KS M 0009</td>
+                </tr>
+                <tr>
+                    <td>내열성(80°C)</td>
+                    <td>-</td>
+                    <td>이상 없을 것</td>
+                    <td style="border-right: none;">KS F 4917</td>
+                </tr>
+                <tr>
+                    <td>흘러내림저항성</td>
+                    <td>mm</td>
+                    <td>3매 모두 흐름길이가 3.0이하이고 주름발생 등이 없을 것</td>
+                    <td style="border-right: none;">KS F 3211</td>
+                </tr>
+                <tr>
+                    <td>내알칼리성</td>
+                    <td>-</td>
+                    <td>이상 없을 것</td>
+                    <td style="border-right: none;">KS M ISO 2812</td>
+                </tr>
+                <tr>
+                    <td>저온굴곡성(-15°C)</td>
+                    <td>-</td>
+                    <td>이상 없을 것</td>
+                    <td style="border-right: none;">KS M 5000</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <?php include_once(G5_PATH.'/tail.php'); ?>
+</div>
